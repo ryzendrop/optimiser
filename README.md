@@ -70,31 +70,7 @@ View Optimizer in action through our [Screenshots](https://github.com/hellzerg/o
 <h2>🔨 Automation using Templating</h2> 
 </center>
 
-Explore the possibilities of automation with Optimizer through our [Automation Guide](https://github.com/hellzerg/optimizer/blob/master/AUTOMATION.md).
 
-<center>
-<h2> 🔨 Command-line Options</h2> 
-</center>
-
-Check out the [Command-line Options](https://github.com/hellzerg/optimizer/blob/master/CONFS.md) available for Optimizer.
-
-<center>
-<h2> ❓ Frequently Asked Questions</h2> 
-</center>
-
-Find answers to common queries in the [FAQ Section](https://github.com/hellzerg/optimizer/blob/master/FAQ.md).
-
-<center>
-<h2> 📰 Changelog</h2> 
-</center>
-
-Stay updated with the latest changes through the [Changelog](https://github.com/hellzerg/optimizer/blob/master/CHANGELOG.md).
-
-<center>
-<h2>🛡️ Security Policy</h2> 
-</center>
-
-Learn about our security measures in the [Security Policy](https://github.com/hellzerg/optimizer/blob/master/SECURITY.md).
 
 <center>
 <h2> 💻 Compatibility</h2> 
@@ -117,11 +93,6 @@ Learn about our security measures in the [Security Policy](https://github.com/he
 
 If you find this tool useful, consider showing your support by [donating through PayPal](https://www.paypal.com/paypalme/supportoptimizer).
 
-<center>
-<h2> 🌐 Join our Community</h2>
-</center>
-
-Be a part of our [Discord](https://discord.gg/RmHYWMxWfJ) community.
 
 <center>
 <h2> ❤️ Credits and Acknowledgments</h2>
@@ -168,4 +139,4 @@ We'd like to extend our gratitude to the following contributors for their transl
 
 If you would like to translate the app into your language, you can do so, by translating the EN.json and making a PR.
 Don't forget to mention your language's official name, as well as its national flag.
-- [EN.json](https://github.com/hellzerg/optimizer/blob/master/Optimizer/Resources/i18n/EN.json)
+
